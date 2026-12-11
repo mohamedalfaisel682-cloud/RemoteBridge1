@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: remotebridge1-render
+    name: remotebridge-signaling
     env: docker
     plan: free
     region: frankfurt
